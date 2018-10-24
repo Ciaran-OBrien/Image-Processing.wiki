@@ -9,3 +9,11 @@ Our first port of call was to actually seek each other out, and put a face to th
 * Establish a methodology of implementing the recognition autonomously 
 
 Following on from the meeting, the above mentioned items became our action items for all team members collectively.
+
+## Implementation 
+
+Next we spoke ad-lib about how we should move forward trying to implement this project. 
+Diarmuid argued the point of using an "if-else" decision tree to match unique features of vehicle in order to determine what category vehicle a given image belonged to.
+Secondly, he argued the point of superimposing images of the same category of vehicle in order to find matching features.
+
+I offered a point of using guided machine learning, with the help of some pre processing in order to categorise the vehicle, however, as pointed out by the rest of the team, this method is too much a part of a machine learning module, rather than an image processing module. 
