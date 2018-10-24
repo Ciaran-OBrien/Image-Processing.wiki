@@ -17,3 +17,7 @@ Diarmuid argued the point of using an "if-else" decision tree to match unique fe
 Secondly, he argued the point of superimposing images of the same category of vehicle in order to find matching features.
 
 I offered a point of using guided machine learning, with the help of some pre processing in order to categorise the vehicle, however, as pointed out by the rest of the team, this method is too much a part of a machine learning module, rather than an image processing module. 
+
+# Minutes
+Please see team minutes found here hosted on Google Drive (DIT sign in required)
+[Team Meetings](https://drive.google.com/a/mydit.ie/file/d/1U5HW3NwBQnWE8EPBpTXetK3Cy8guLGGR/view?usp=sharing)
