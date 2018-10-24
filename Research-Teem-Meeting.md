@@ -8,4 +8,10 @@ Jane shared our confusion as to how we should tackle this problem, and did menti
 
 ## How to Implement 
 
-We bounced our ideas off Jane, and she agreed we should look at trying to extract key features from vehicles. Furthermore, we should look as trying to measure the size of the vehicle in the image, and use the wheels as a bases as to how we'll get a measurement. This measurement will either be a pixel count, metric length representation, or a ratio of lengths.
+We bounced our ideas off Jane, and she agreed we should look at trying to extract key features from vehicles. Furthermore, we should look as trying to measure the size of the vehicle in the image, and use the wheels as a bases as to how we'll get a measurement. This measurement will either be:
+* a pixel count 
+* metric length representation
+* a ratio of lengths.
+![Wheel sizes](https://www.tirerack.com/images/tires/tiretech/plus_size_wheels_tires/plussizegraphic_2_L.jpg)
+
+Using the chart above as a starting point, we can see that if we can isolate the size of the wheel in an image, we can make an approximation of the size of the vehicle as either one of the measurement mentioned above.
