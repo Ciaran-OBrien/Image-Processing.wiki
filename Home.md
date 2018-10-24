@@ -8,4 +8,5 @@
 | 15-10-2018 | [Edge Detection Research](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Edge-Detection-Research) |
 | 19-10-2018 | [Wheel Detection](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Wheel-Detection)|
 | 24-10-2018 | [Team Meeting](Link)| 
+| 25-10-2018 | [Background Removal](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Background-Removal)| 
 
