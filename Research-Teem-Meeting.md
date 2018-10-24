@@ -15,3 +15,7 @@ We bounced our ideas off Jane, and she agreed we should look at trying to extrac
 ![Wheel sizes](https://i.imgur.com/hxhY2p0.jpg)
 
 Using the chart above as a starting point, we can see that if we can isolate the size of the wheel in an image, we can make an approximation of the size of the vehicle as either one of the measurement mentioned above.
+
+## Team Minutes
+Team minutes can be found here hosted on Google Drive (DIT signin required)
+[Team Minutes](https://drive.google.com/a/mydit.ie/file/d/1QrloENahs6LDL82IP4aceoRQ4f9p1iIG/view?usp=sharing)
