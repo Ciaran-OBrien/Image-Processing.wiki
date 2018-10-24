@@ -12,6 +12,6 @@ We bounced our ideas off Jane, and she agreed we should look at trying to extrac
 * a pixel count 
 * metric length representation
 * a ratio of lengths.
-![Wheel sizes](https://www.tirerack.com/images/tires/tiretech/plus_size_wheels_tires/plussizegraphic_2_L.jpg)
+![Wheel sizes](https://i.imgur.com/a/Z718x9Z.jpg)
 
 Using the chart above as a starting point, we can see that if we can isolate the size of the wheel in an image, we can make an approximation of the size of the vehicle as either one of the measurement mentioned above.
