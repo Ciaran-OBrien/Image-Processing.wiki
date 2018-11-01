@@ -26,5 +26,5 @@ Had success in replacing skimage's Sobel edge detection, with openCV's sobel edg
 
 `cv2.Sobel(src, ddepth, dx, dy[, dst[, ksize[, scale[, delta[, borderType]]]]]) → dst`
 
-The resulting image is not the same standard of edge detection as what was obtained by skimage's results. It was decided that Sobel must unfortunately be dropped as our edge detection method, in favour for Canny Edge detection, which is proving to be on par with Sobel in it's results as part of Robert's and Diarmuid's work
+The resulting image is not the same standard of edge detection as what was obtained by skimage's results. It was decided that Sobel must unfortunately be dropped as our edge detection method, in favour for Canny Edge detection, which is proving to be on par with Sobel in it's results as part of Robert's and Diarmuid's work.
 Further discussion can be found [here.](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Resolving-skimage-problems)
