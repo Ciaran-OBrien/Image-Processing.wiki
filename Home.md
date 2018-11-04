@@ -9,5 +9,6 @@
 | 19-10-2018 | [Wheel Detection](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Wheel-Detection)|
 | 24-10-2018 | [Team Meeting](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Post-Research-Meeting)| 
 | 25-10-2018 | [Background Removal](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Background-Removal)| 
+| 30-10-2018 | [Skimage problems](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Resolving-skimage-problems)|
 | 31-10-2018 | [Team Meeting](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Team-Meeting) |
 
