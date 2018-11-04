@@ -26,7 +26,7 @@ cv2.fillConvexPoly(mask, max_contour[0], (255))
 The resulting mask from the sample images, doesn't provide as clean as an edge. 
 ![Noisey Sobel Edge](https://i.imgur.com/2nWrixU.png)
 
-Here we see that great edge detection as seen inn my previous post here.
+Here we see that great edge detection as seen inn my previous post [here.](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Edge-Detection-Research)
 But then after the dtype casting, finding contours, then applying polyFill mask, we can a messy output. Not usable for background extraction.
 ![Noised Edge Mask](https://i.imgur.com/jjpFdUD.jpg)
 
