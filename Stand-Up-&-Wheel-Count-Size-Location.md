@@ -77,12 +77,20 @@ print(wheelData)
     18         19        90       144          22
     19         20       438        76          17
     
+### Image results
+
+![Truck Wheels](https://imgur.com/A4oCyHQ.jpg)
+
+The truck's wheel output is seen above. As you can see, there are way too many circles captured as false positives, but this will be dealt with later. What's more important, is that all the wheels are perfectly captured. This can be seen in various test outputs below. 
+
+![Car Wheels](https://imgur.com/ZQhw7jL.jpg)
+
+![Bus Wheels](https://imgur.com/CkK08St.jpg)
 
 
+### Actual Wheels
 
-
-
-
+As mentioned previously, we need to deal with all the false positives outliers. To do so, I simply just used a buffer of the lower third of the image. so from this, we can then only save the circle we're interested in (The actual wheels of the vehicles). There's also another check, the wheel size. For some images, the full size of the wheel isn't captured. So to deal with this, I just took the size of the largest wheel captured, and set that as the size of the vehicle's wheels. This is a crude wheel size assignment, but it provides the information we require, to a reasonable degree of accuracy. 
 
 ```python
 actualWheels = []
@@ -110,4 +118,7 @@ print(actualWheels)
     3         13       528       186          49
     4         16       170       196          49
     5         18        66       196          49
-    
+
+
+### Results
+Again, the outputs here are from the truck. As you can see, all of the wheels in the original image are captured, along with the size set to the largest wheel size.    
