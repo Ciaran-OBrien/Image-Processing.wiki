@@ -11,5 +11,5 @@
 | 25-10-2018 | [Background Removal](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Background-Removal)| 
 | 30-10-2018 | [Skimage problems](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Resolving-skimage-problems)|
 | 31-10-2018 | [Team Meeting](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Team-Meeting) |
-| 07-11-2018 | [Stand-Up & Wheels ]() |
+| 07-11-2018 | [Stand-Up & Wheels](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Stand-Up-&-Wheel-Count-Size-Location) |
 
