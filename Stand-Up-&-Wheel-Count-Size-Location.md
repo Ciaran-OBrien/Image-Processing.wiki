@@ -1,4 +1,26 @@
+# Team Stand-Up
 
+We meet today original for a team coding scrimmage, in order to get a chunk of the coding work out of the way. However, due to time constraints everyone had with regards to other module work & assignments. In place of this, we had a quick _Stand-Up_ meeting, whereby we discussed our current work thus far, as well as our plans for moving forward and any possible barriers stopping us completing these tasks.
+
+Full minutes can be found [here.](https://drive.google.com/a/mydit.ie/file/d/1FBG5cI4Yvz0Mr4xAwwWsWLj5R98Szud4/view?usp=sharing) (DIT Sign-in required)
+ 
+
+## Wheel Detection
+
+``` python
+# Original Code
+circles = cv2.HoughCircles(img, #src Image
+cv2.HOUGH_GRADIENT, # Hough Circling Method
+1, # DP
+30, # Minimum distance between centroids
+param1=140, # Canny Edge Detection Thresholding
+param2=40, # Accumulator threshold for the circle centers. Lower means more false positives
+minRadius=0, # Minimum radius allowed for a detected Circle
+maxRadius=50) # Maximum radius allowed for a detected Circle
+```
+## Testing the code
+
+The above code was used to test it's results at capturing all the wheels in the project vehicle images. I had various results, and had to tweak the HoughCircles parameters according to the best fit for each vehicle. So by accumulating the best cases for each vehicle, I came up with a _compromising_ set of parameters used below.
 
 ```python
 cols = ['Wheel No.', 'X Coords', 'Y Coords','Wheel Diam']
@@ -7,8 +29,6 @@ circleLocations = []
 # Working best if we take the greyscaled image as HoughCircles fxn preforms canny edge on the image anyway
 img = cv2.medianBlur(greyscale_image,5)
 cimg = cv2.cvtColor(img,cv2.COLOR_GRAY2BGR)
-# houghCircle(src,mode,dp,min distance between centroids,param1=canny threshold , param2 = smaller means more false positives, 
-# then min/max radius of the circles) 
 circles = cv2.HoughCircles( img,
                             cv2.HOUGH_GRADIENT,
                             1,
