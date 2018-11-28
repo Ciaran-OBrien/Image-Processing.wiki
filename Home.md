@@ -12,4 +12,4 @@
 | 30-10-2018 | [Skimage problems](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Resolving-skimage-problems)|
 | 31-10-2018 | [Team Meeting](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Team-Meeting) |
 | 07-11-2018 | [Stand-Up & Wheels](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Stand-Up-&-Wheel-Count-Size-Location) |
-
+| 22-11-2018 | [Putting it all together](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Putting-it-all-together) |
