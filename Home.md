@@ -13,3 +13,8 @@
 | 31-10-2018 | [Team Meeting](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Team-Meeting) |
 | 07-11-2018 | [Stand-Up & Wheels](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Stand-Up-&-Wheel-Count-Size-Location) |
 | 22-11-2018 | [Putting it all together](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Putting-it-all-together) |
+| 28-11-2018 | [Operation Classification](https://github.com/Ciaran-OBrien/Image-Processing/wiki/Operation-Classification) |
+
+
+
+
